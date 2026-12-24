@@ -1,4 +1,4 @@
-## One-Sample t-Test from Excel
+## Two Sample Welches t-Test from Excel
 A Python project that reads two samples of numeric data from an Excel file (columns A and B) and performs a two-sample Welch's t-test to determine whether there is a true difference of means. It reports the sample statistics, the test statistic, the p-value, and a decision, and it generates two annotated plots: a histogram of both samples and a t-distribution curve showing the rejection region and the observed p-value.
 
 ## Features
